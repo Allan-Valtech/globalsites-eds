@@ -1,0 +1,23 @@
+---
+description: Figma → EDS implementation workflow (Jira story + Figma URL)
+alwaysApply: false
+globs: blocks/**/*
+---
+
+# Figma → EDS Blocks Workflow
+
+When the user provides a **Jira story** (ticket ID or link) and a **Figma URL**, treat the request as: implement this design in the EDS project as one or more blocks.
+
+## Steps
+
+1. **Parse the request**: Note the Jira reference and Figma URL. The user may paste the Figma link (e.g. `https://www.figma.com/design/...` or `https://www.figma.com/file/...`).
+2. **Design input**: If TalkToFigma MCP is connected (user has joined a channel in the Figma plugin), use MCP tools (`read_my_design`, `get_document_info`, `get_selection`, etc.) to read the design. Otherwise use any screenshot, specs, or description the user provides; ask for a screenshot or key specs if needed.
+3. **Choose approach**:
+   - **Reuse**: If the design matches an existing block (hero, cards, columns, header, footer, fragment), extend that block or add variants.
+   - **New block**: If it’s a new component, add a new block under `blocks/<blockname>/` following the EDS block structure rule.
+4. **Implement**: Create or update only under allowed paths: `blocks/`, `fragments/`, `styles/`, `scripts/`, and related config (e.g. `component-definition.json`, `component-models.json`) if the block is authorable in Universal Editor.
+5. **Conventions**: Author-first (content in doc/table), responsive, accessible, minimal JS. Use `createOptimizedPicture` and `moveInstrumentation` from `scripts/aem.js` where applicable; add `data-aue-prop` / `data-aue-type` for UE-editable fields.
+
+## Prompt template for user
+
+You can ask the user: *"Implement [Jira-XXX]: [Figma URL]. Optionally paste a screenshot or list key specs (sections, copy, CTAs)."*

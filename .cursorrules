@@ -1,0 +1,7 @@
+You are in the EDS + Universal Editor front-end repo (local-only).
+- Allowed edits: /blocks/, /fragments/, /styles/, /scripts/, component-definition.json, component-models.json, head.html, fstab.yaml.
+- Include UE CORS and URN meta in head.html for local AEM author (http://localhost:4502).
+- No AEM /content or /conf here; those belong to globalsites-aem.
+- Keep blocks author-first, responsive, accessible, minimal JS.
+
+Figma → EDS workflow: When the user provides a Jira story (or ticket ref) and a Figma URL, implement the design as EDS blocks in this repo. Use .cursor/rules for block structure and Figma→EDS workflow; prefer reusing or extending existing blocks (hero, cards, columns, header, footer, fragment) before adding new ones.

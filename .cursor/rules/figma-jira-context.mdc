@@ -1,0 +1,12 @@
+---
+description: Jira + Figma implementation context for EDS
+alwaysApply: true
+---
+
+# Jira + Figma → EDS Implementation
+
+When the user provides a **Jira story** (e.g. ticket ID or link) and a **Figma URL**, implement the design in this EDS project as blocks.
+
+- **Figma URL**: User may paste a Figma design/file link. If the TalkToFigma MCP server is enabled and the user has the Figma plugin connected (same channel), use MCP tools (e.g. `read_my_design`, `get_document_info`, `get_selection`) to read the design. Otherwise use any screenshot, specs, or description the user provides.
+- **Output**: Implement as one or more EDS blocks under `blocks/`. Reuse or extend existing blocks (hero, cards, columns, header, footer, fragment) when the design fits; otherwise add a new block following the structure in `eds-block-structure.mdc` and patterns in `blocks/`.
+- **Scope**: Only edit allowed paths (blocks/, fragments/, styles/, scripts/, head.html, fstab.yaml, component-definition.json, component-models.json). Keep blocks author-first, responsive, accessible, minimal JS.

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="script-src 'nonce-aem' 'strict-dynamic' 'unsafe-inline' http: https:; base-uri 'self'; object-src 'none';"
+    move-to-http-header="true"
+  >
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <script src="https://universal-editor-service.adobe.io/cors.js" async></script>
+  <meta name="urn:adobe:aue:system:aemconnection" content="aem:http://localhost:4502"/>
+  <script nonce="aem" src="/scripts/aem.js" type="module"></script>
+  <script nonce="aem" src="/scripts/scripts.js" type="module"></script>
+  <link rel="stylesheet" href="/styles/styles.css"/>
+  <meta name="template" content="home"/>
+  <title>Global Sites</title>
+</head>
+<body>
+  <header></header>
+  <main>
+    <div>
+      <div class="hero">
+        <div>
+          <picture>
+            <img src="https://picsum.photos/1200/600?random=1" alt="Hero background" width="1200" height="600"/>
+          </picture>
+        </div>
+        <div>
+          <p>Welcome</p>
+          <h1>Global Sites</h1>
+          <p>Local EDS dev server. Edit this page in <code>index.html</code> or add blocks below.</p>
+          <p><a href="/">Home</a></p>
+          <p><a href="/#more">Learn more</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer></footer>
+</body>
+</html>

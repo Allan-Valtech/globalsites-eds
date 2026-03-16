@@ -1,0 +1,17 @@
+---
+description: EDS block folder structure and patterns for blocks/
+globs: blocks/**/*
+alwaysApply: false
+---
+
+# EDS Block Structure
+
+Each block is a folder under `blocks/<blockname>/` with:
+
+- **`<blockname>.js`**: Default export `function decorate(block)`. Receives the block DOM (first class = block name). Transform table/doc content into final markup; use `block.replaceChildren(...)` or replace inner structure. Import from `../../scripts/aem.js`: `createOptimizedPicture`, `moveInstrumentation`. For UE: set `data-aue-prop` and `data-aue-type` on editable elements.
+- **`<blockname>.css`**: Scoped under `.blockname` (and `.blockname-wrapper`, `.blockname-container` when in a section). Mobile-first; use `@media (width >= ...)` for breakpoints.
+- **`_<blockname>.json`** (optional): For Universal Editor. `definitions` (block title, id, xwalk template) and `models` (fields with component, name, label, valueType). Wire to `resourceType` and template as in existing blocks.
+
+Block is detected by the **first class** on the section’s inner div (e.g. `<div class="hero">` → `blocks/hero/hero.js`). Content comes from the document (table or divs); keep structure author-friendly (rows/columns in doc map to layout).
+
+Existing blocks to reuse or mirror: `hero`, `cards`, `columns`, `header`, `footer`, `fragment`.

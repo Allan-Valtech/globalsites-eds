@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="script-src 'nonce-aem' 'strict-dynamic' 'unsafe-inline' http: https:; base-uri 'self'; object-src 'none';"
+    move-to-http-header="true"
+  >
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <script src="https://universal-editor-service.adobe.io/cors.js" async></script>
+  <meta name="urn:adobe:aue:system:aemconnection" content="aem:http://localhost:4502"/>
+  <script nonce="aem" src="/scripts/aem.js" type="module"></script>
+  <script nonce="aem" src="/scripts/scripts.js" type="module"></script>
+  <link rel="stylesheet" href="/styles/styles.css"/>
+  <meta name="template" content="content"/>
+  <title>Content – Global Sites</title>
+</head>
+<body>
+  <header></header>
+  <main>
+    <div>
+      <div>
+        <h1>Content page</h1>
+        <p>This is the <strong>content</strong> template. Use it for article-style pages with a heading, body copy, and optional columns or cards below.</p>
+      </div>
+    </div>
+    <div>
+      <div class="columns">
+        <div>
+          <div>
+            <h3>Column one</h3>
+            <p>First column content. Add text, images, or links.</p>
+          </div>
+          <div>
+            <h3>Column two</h3>
+            <p>Second column content. Keeps layout responsive.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="cards">
+        <div>
+          <div>
+            <picture>
+              <img src="https://picsum.photos/400/250?random=1" alt="Card 1" width="400" height="250"/>
+            </picture>
+          </div>
+          <div>
+            <h3>Card one</h3>
+            <p>Short description or link.</p>
+          </div>
+        </div>
+        <div>
+          <div>
+            <picture>
+              <img src="https://picsum.photos/400/250?random=2" alt="Card 2" width="400" height="250"/>
+            </picture>
+          </div>
+          <div>
+            <h3>Card two</h3>
+            <p>Short description or link.</p>
+          </div>
+        </div>
+        <div>
+          <div>
+            <picture>
+              <img src="https://picsum.photos/400/250?random=3" alt="Card 3" width="400" height="250"/>
+            </picture>
+          </div>
+          <div>
+            <h3>Card three</h3>
+            <p>Short description or link.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer></footer>
+</body>
+</html>
