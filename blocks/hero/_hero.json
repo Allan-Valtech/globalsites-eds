@@ -29,12 +29,6 @@
         },
         {
           "component": "text",
-          "name": "imageAlt",
-          "label": "Image Alt",
-          "valueType": "string"
-        },
-        {
-          "component": "text",
           "name": "eyebrow",
           "label": "Eyebrow",
           "valueType": "string"
@@ -48,14 +42,8 @@
         {
           "component": "richtext",
           "name": "copy",
-          "label": "Copy",
+          "label": "Copy (links become CTAs)",
           "valueType": "string"
-        },
-        {
-          "component": "aem-content",
-          "name": "ctas",
-          "label": "CTAs",
-          "multi": true
         }
       ]
     }
